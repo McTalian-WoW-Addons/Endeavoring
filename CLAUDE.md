@@ -12,7 +12,7 @@ In-game: `/endeavoring` or `/ndvr`.
 - Every file starts `local addonName = select(1, ...)` then `local ns = select(2, ...)`; modules end `ns.X = X` (no `return`).
 - Strings via `ns.L["Key"]`, key added to `Endeavoring/locale/enUS.lua` under the current `--#region` block.
 - Specs build `ns` with `Endeavoring_spec/_mocks/nsMocks.CreateNS()`; `LoadOrder_spec.lua` `loadfile()`s every `.toc` module in order to catch load errors.
-Full list: `docs/agent/conventions.md`.
+  Full list: `docs/agent/conventions.md`.
 
 ## Docs
 
