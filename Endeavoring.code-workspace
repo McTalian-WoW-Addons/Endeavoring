@@ -63,7 +63,6 @@
 			"**/.git": true
 		},
 		"search.exclude": {
-			"**/node_modules": true,
 			"**/.release": true
 		},
 		"wowAPI.debugMode": true,
