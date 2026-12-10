@@ -16,4 +16,5 @@ jobs:
     with:
       addon-name: Endeavoring
       avatar-url: https://raw.githubusercontent.com/McTalian-WoW-Addons/Endeavoring/refs/heads/main/Endeavoring/Icons/endeavoring.png
+      per-channel-jobs: true
     secrets: inherit
